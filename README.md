@@ -1,5 +1,5 @@
 # Writing For Developers: Blogs That Get Read
-<img src="excerpts/cover_frame.png" align="right" width="200"/>
+<img src="excerpts/book-cutout.png" align="right" width="230"/>
 
 
 *Writing For Developers: Blogs That Get Read* is a practical guide to writing more compelling engineering blog posts. 
